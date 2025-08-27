@@ -1,0 +1,6 @@
+.venv/
+.env
+*.pdf
+oferta_sauny.pdf
+__pycache__/
+*.pyc
