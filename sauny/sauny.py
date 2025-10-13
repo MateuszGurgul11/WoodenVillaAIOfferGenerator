@@ -154,7 +154,7 @@ def sauny_config():
         "Piec elektryczny NARVI 9 kW"
         ])
     
-    paint = st.text_input("Malowanie", value="", placeholder="1x krotne")
+    paint = st.text_input("Malowanie", value="", placeholder="1")
 
     if st.button("Generuj ofertę PDF"):
         sauna_data = {
